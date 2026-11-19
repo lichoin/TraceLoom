@@ -44,6 +44,10 @@ TraceLoom 是[沥泉科技](https://www.lichoin.com/)自研的 **AI 自动化源
 | CVE-2026-111628 | [10up/distributor](https://github.com/10up/distributor) | 2.3 | CWE-502 不可信数据反序列化（PHP 对象注入） | [CVE-2026-111628](https://www.cve.org/CVERecord?id=CVE-2026-111628) |
 | CVE-2026-111624 | [umbraco/Umbraco-CMS](https://github.com/umbraco/Umbraco-CMS) | 6.3 | CWE-862 缺少授权检查（信息泄露） | [CVE-2026-111624](https://www.cve.org/CVERecord?id=CVE-2026-111624) |
 | CVE-2026-87976 | [apache/nifi](https://github.com/apache/nifi) | 7.2 | CWE-22 路径遍历（扩展包存储目录逃逸） | [CVE-2026-87976](https://www.cve.org/CVERecord?id=CVE-2026-87976) |
+| CVE-2026-129881 | [WeblateOrg/weblate](https://github.com/WeblateOrg/weblate) | 6.3 | CWE-863 授权检查不当（全站变更历史泄露工作区信息） | [CVE-2026-129881](https://www.cve.org/CVERecord?id=CVE-2026-129881) |
+| CVE-2026-130385 | [WeblateOrg/weblate](https://github.com/WeblateOrg/weblate) | 2.3 | CWE-367 检查与使用时序竞争（任务状态 API 泄露仓库信息） | [CVE-2026-130385](https://www.cve.org/CVERecord?id=CVE-2026-130385) |
+| CVE-2026-132125 | [WeblateOrg/weblate](https://github.com/WeblateOrg/weblate) | 2.1 | CWE-863 授权检查不当（删除组件列表导致团队权限扩大至整个项目） | [CVE-2026-132125](https://www.cve.org/CVERecord?id=CVE-2026-132125) |
+
 
 > 更多成果持续更新中。
 
