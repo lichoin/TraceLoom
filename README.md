@@ -47,7 +47,13 @@ TraceLoom 是[沥泉科技](https://www.lichoin.com/)自研的 **AI 自动化源
 | CVE-2026-129881 | [WeblateOrg/weblate](https://github.com/WeblateOrg/weblate) | 6.3 | CWE-863 授权检查不当（全站变更历史泄露工作区信息） | [CVE-2026-129881](https://www.cve.org/CVERecord?id=CVE-2026-129881) |
 | CVE-2026-130385 | [WeblateOrg/weblate](https://github.com/WeblateOrg/weblate) | 2.3 | CWE-367 检查与使用时序竞争（任务状态 API 泄露仓库信息） | [CVE-2026-130385](https://www.cve.org/CVERecord?id=CVE-2026-130385) |
 | CVE-2026-132125 | [WeblateOrg/weblate](https://github.com/WeblateOrg/weblate) | 2.1 | CWE-863 授权检查不当（删除组件列表导致团队权限扩大至整个项目） | [CVE-2026-132125](https://www.cve.org/CVERecord?id=CVE-2026-132125) |
-
+| CVE-2026-123006 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | 6.5 | CWE-200 敏感信息泄露（密码哈希泄露） | [CVE-2026-123006](https://www.cve.org/CVERecord?id=CVE-2026-123006) |
+| CVE-2026-125163 | [TYPO3/typo3](https://github.com/TYPO3/typo3) | 6.3 | CWE-434 危险文件类型上传限制不当 | [CVE-2026-125163](https://www.cve.org/CVERecord?id=CVE-2026-125163) |
+| CVE-2026-129364 | [joomla/joomla-cms](https://github.com/joomla/joomla-cms) | 8.4 | CWE-79 跨站脚本（XSS） | [CVE-2026-129364](https://www.cve.org/CVERecord?id=CVE-2026-129364) |
+| CVE-2026-133209 | [revive-adserver/revive-adserver](https://github.com/revive-adserver/revive-adserver) | 3.1 | CWE-613 会话过期不充分 | [CVE-2026-133209](https://www.cve.org/CVERecord?id=CVE-2026-133209) |
+| CVE-2026-139876 | [axios/axios](https://github.com/axios/axios) | 8.2 | CWE-1321 原型污染（拒绝服务） | [CVE-2026-139876](https://www.cve.org/CVERecord?id=CVE-2026-139876) |
+| CVE-2026-135255 | [hashicorp/consul](https://github.com/hashicorp/consul) | 5.3 | CWE-420 替代通道保护不足（授权绕过） | [CVE-2026-135255](https://www.cve.org/CVERecord?id=CVE-2026-135255) |
+| CVE-2026-120701 | [geoserver/geoserver](https://github.com/geoserver/geoserver) | 7.5 | CWE-918 服务端请求伪造（SSRF） | [CVE-2026-120701](https://www.cve.org/CVERecord?id=CVE-2026-120701) |
 
 > 更多成果持续更新中。
 
